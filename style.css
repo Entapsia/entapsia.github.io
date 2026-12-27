@@ -1,0 +1,36 @@
+:root { color-scheme: light dark; --papier: light-dark(#ffffff, #141518); --texte: light-dark(#1b1c20, #eceae5); --doux: light-dark(#575a63, #b0b1b8); --trait: light-dark(#dcdde1, #35373e); --lien: light-dark(#1d4695, #9dbdf5); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papier); color: var(--texte); font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word; }
+main, nav, header div { max-width: 44rem; margin: 0 auto; padding-inline: 1.25rem; }
+main { padding-block: 1.5rem 4rem; }
+a { color: var(--lien); }
+a:focus-visible { outline: 3px solid var(--lien); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h2 { font-size: 1.35rem; margin: 2.5rem 0 .6rem; }
+h3 { font-size: 1.08rem; margin: 1.6rem 0 .4rem; }
+ul { padding-inline-start: 1.25rem; }
+li { margin-block: .5rem; }
+header { background: var(--fond); color: #fff; }
+header div { padding-block: 1rem 1.75rem; }
+header img { display: block; border-radius: 22%; margin-top: 1rem; box-shadow: 0 0 0 1px #ffffff2e; }
+header h1 { font-size: clamp(2.1rem, 7vw, 3rem); margin: 1rem 0 .25rem; }
+header p { margin: 0; font-size: 1.15rem; }
+.retour { display: inline-block; padding-block: .6rem; color: #fff; }
+.retour:focus-visible { outline-color: #fff; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding-block: .5rem; border-bottom: 1px solid var(--trait); }
+nav a, nav strong { padding-block: .55rem; }
+.date { color: var(--doux); margin-top: 0; }
+.avis { margin: 0; padding: .6rem 1.25rem; text-align: center; font-weight: 600; background: #f2c14e; color: #1b1c20; }
+.accueil { max-width: 70rem; }
+.accueil h1 { font-size: clamp(2.4rem, 8vw, 3.25rem); margin: 1rem 0 .5rem; }
+.intro { max-width: 44rem; margin-bottom: 2rem; }
+.intro span, .accueil p[lang=en] { color: var(--doux); }
+.applis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1rem; }
+section { display: flex; gap: 1.25rem; align-items: center; padding: 1.5rem; border-radius: 1.25rem; background: var(--fond); color: #fff; }
+section > div { min-width: 0; }
+section img { flex: none; width: clamp(76px, 20vw, 112px); height: auto; border-radius: 22%; box-shadow: 0 0 0 1px #ffffff2e; }
+section h2 { margin: 0 0 .3rem; font-size: 1.6rem; }
+section p { margin: 0; line-height: 1.45; }
+.liens { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin-top: .4rem; }
+.liens a { color: #fff; padding-block: .55rem; }
+.liens a:focus-visible { outline-color: #fff; }
